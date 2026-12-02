@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use OpenResearchMetrics, please cite it as below."
 type: software
 title: "OpenResearchMetrics: transparent open science indicators for responsible research assessment"
-version: 0.1.0
+version: 0.1.1
 date-released: 2026-11-02
 authors:
   - family-names: "Sánchez-Núñez"
